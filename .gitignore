@@ -1,0 +1,14 @@
+*.hex
+*.bin
+*.obj
+*.OBJ
+*.lst
+*.LST
+*.m51
+*.M51
+*.uvproj
+*.uvprojx
+*.uvopt
+*.uvoptx
+*.bak
+*.zip
